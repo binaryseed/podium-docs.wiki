@@ -8,6 +8,6 @@ You can setup sessions however you like..
 
 Teams have a number below them - this is their `rating` - it's a measure of how well the players on that team have done in the past, and can be used to help you pre-seed the tourney.
 
-When you are finished arranging teams and sessions, you need to `Rebuild` the sessions. You can rebuild all of them at one time, or rebuild an individual session. Once you have started a session, rebuilding it will erase any results that have been entered.
+When you are finished arranging teams and sessions, you need to `Rebuild` the sessions. You can rebuild all of them at one time, or rebuild an individual session. Once you have started a session, rebuilding it will erase any results that have been entered. If you need to re-arrange one session after another has already started, you can do this - just click the button for that session, and the others will be left alone.
 
 ![screen_shot_2015-05-07_at_8_30_17_pm](https://cloud.githubusercontent.com/assets/39946/7530132/04efaa6a-f4f8-11e4-8f6b-f258c19224ed.png)
