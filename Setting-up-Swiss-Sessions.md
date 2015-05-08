@@ -2,6 +2,12 @@ You can setup sessions however you like..
 
 * Add any number of sessions
 * Move teams between sessions
-* Pre-seed sessions
+* Pre-seed sessions in any order
 
 ![screen_shot_2015-05-07_at_8_24_10_pm](https://cloud.githubusercontent.com/assets/39946/7530104/a2c761ca-f4f7-11e4-976b-63b9fb50a7ed.png)
+
+Teams have a number below them - this is their `rating` - it's a measure of how well the players on that team have done in the past, and can be used to help you pre-seed the tourney.
+
+When you are finished arranging teams and sessions, you need to `Rebuild` the sessions. You can rebuild all of them at one time, or rebuild an individual session. Once you have started a session, rebuilding it will erase any results that have been entered.
+
+![screen_shot_2015-05-07_at_8_30_17_pm](https://cloud.githubusercontent.com/assets/39946/7530132/04efaa6a-f4f8-11e4-8f6b-f258c19224ed.png)
