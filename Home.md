@@ -3,7 +3,7 @@
 
 #### Command Center
 
-If you've created a tourney, you can easily get to the `Command Center` from the Podium home page, or from the registration email you received..
+If you've created a tourney, you can easily get to the `Command Center` from the Podium home page (you must be logged in), or using the link in the registration email you received..
 
 ![screen_shot_2015-05-19_at_8_33_25_pm](https://cloud.githubusercontent.com/assets/39946/7718534/cfbf3752-fe66-11e4-9e37-9645a17e2b9f.png)
 
