@@ -17,7 +17,7 @@ Most tourney management options are inside the `<tourney>` editor, which is easy
 
 #### Navigation
 
-* Left - `<tourney>` and `<swiss>` editors
+* Left - `<tourney>` and `<swiss>` editors, Links to `Follow` and `Registration` pages
 * Center - Switch between `Rounds`
 * Right - Switch between `Swiss Sessions`, `Brackets`, and `Bench` mode
 
