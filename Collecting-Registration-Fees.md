@@ -18,4 +18,6 @@ As players register, their credit card information will be collected. When you `
 
 To transfer the collected funds, you'll need to enter in the details for a US debit card, and then you can transfer the funds with a single click. You may transfer funds at any time, and you can transfer funds multiple times.
 
+**You must be logged into Podium in order to see any payment related information in the command center**
+
 ![screen_shot_2015-05-19_at_8_13_01_pm](https://cloud.githubusercontent.com/assets/39946/7718359/1aeb656e-fe64-11e4-9c92-359e6828a675.png)
