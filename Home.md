@@ -14,3 +14,11 @@ If you've created a tourney, you can easily get to the `Command Center` from the
 Most tourney management options are inside the `<tourney>` editor, which is easy to access inside the `Command Center`
 
 ![screen_shot_2015-05-19_at_8_40_11_pm](https://cloud.githubusercontent.com/assets/39946/7718563/74aedb96-fe67-11e4-9d7d-8a00e87dd288.png)
+
+#### Navigation
+
+* Left - `<tourney>` and `<swiss>` editors
+* Center - Switch between `Rounds`
+* Right - Switch between `Swiss Sessions`, `Brackets`, and `Bench` mode
+
+![screen_shot_2015-05-19_at_8_46_46_pm](https://cloud.githubusercontent.com/assets/39946/7718661/bde01f36-fe68-11e4-92fe-bb7fe9faa3b3.png)
