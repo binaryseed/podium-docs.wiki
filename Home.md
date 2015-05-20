@@ -1,6 +1,8 @@
 
 ### `Podium` Overview
 
+You can try out all of Podium using the [Sandbox](https://www.podiumbikepolo.com/t/ah) before creating a your tournament
+
 #### Command Center
 
 If you've created a tourney, you can easily get to the `Command Center` from the Podium home page (you must be logged in), or using the link in the registration email you received..
