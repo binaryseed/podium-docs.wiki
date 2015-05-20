@@ -14,6 +14,8 @@ Podium can collect registration fees for you, turning one of the most complex pa
 
 As players register, their credit card information will be collected. When you `Accept` a team, their card will be charged. After 2 business days, the funds will become available for you to transfer to your US debit card.
 
+Team registration is managed in the `<tourney>` editor.
+
 As teams register, they'll show up in the wait-list, ready for you to approve.
 
 * `Approve Team` - to confirm the team's registration, and charge their credit cards.
