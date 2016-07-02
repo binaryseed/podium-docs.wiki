@@ -12,4 +12,4 @@ Then you'll be presented with a simple form for changing your card:
 
 <img width="283" alt="screen_shot_2016-07-02_at_4_31_49_pm" src="https://cloud.githubusercontent.com/assets/39946/16542962/88233494-4072-11e6-9f6a-0cf9dba68c8d.png">
 
-Card information is not stored by `Podium`, card processing is handled by [Stripe](https://stripe.com)
+Card information is not stored by `Podium`, all card processing is handled by [Stripe](https://stripe.com)
